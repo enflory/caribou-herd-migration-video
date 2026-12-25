@@ -1,0 +1,9 @@
+# generated: models, renders, simulations and composited frames
+/data/
+/out/
+__pycache__/
+*.pyc
+
+# local settings and secrets
+.env
+.env.*
